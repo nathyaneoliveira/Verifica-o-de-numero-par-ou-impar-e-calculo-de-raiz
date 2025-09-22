@@ -1,0 +1,1 @@
+# Verifica-o-de-numero-par-ou-impar-e-calculo-de-raiz
